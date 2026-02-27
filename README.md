@@ -1,28 +1,34 @@
 # readme
 About me and what I am doing
 
-Sayan Maiti
+# Sayan Maiti
 AI Product Builder (I believe this is what I want at heart)
-
 I liked to learn and build AI-driven products that automate real workflows.
 
-Focus:
+# Focus
 AI Agents • Voice AI • Marketplaces • Automation • Products
 
-What I Build - Products that remove manual work.
+# Background
+15+ years building consumer technology products across Europe and Asia.
 
-Examples of problems I work on:
+# Experience in
+- Marketplaces
+- Payment products
+- Ecommerce products
+- ML models
+- AI driven automation
+
+# Examples of problems I am working on currently
 - AI chat and voice agents for booking and customer support
 - Marketplace optimization systems
 - AI copilots for operations teams
 
-Current Experiments
+# Current Experiments
 - A task management App for my shopping needs
 - Voice AI for taxi booking automation
 - AI agents that complete operational tasks
 
-
-Product Principles
+# Product Principles
 A few things I believe strongly
 - Start with a painful real problem
 - Have a clear hypothesis
@@ -30,24 +36,13 @@ A few things I believe strongly
 - Product should remove friction
 More details here - https://sayanmaiti.substack.com/p/things-i-believe
 
-Tech I am Exploring
+# Tech I am Exploring
 - Python
 - Prompt engineering
 - LLMs - OpenAI, Claude, Gemini
 - Simple web apps
 
-
-Background
-- 15+ years building consumer technology products across Europe and Asia.
-
-Experience in:
-- Marketplaces
-- Payment products
-- Ecommerce products
-- ML models
-- AI driven automation
-
-Open To
-- Product collaboration
-- Opportunities to learn/help
+# Open To
+- Product collaboration (Working together)
+- Opportunities to learn/help/consult
 

@@ -1,30 +1,27 @@
 # Sayan Maiti
 
-**AI product builder.** I learn by building AI-driven products that automate real workflows.
+**AI product builder & COACH.** I learn by building AI-driven products that automate workflows.
 
-I have spent 15+ years building consumer technology products across Europe and Asia, mostly in marketplaces, payments and e-commerce. My focus now is applying AI agents, voice AI and automation to operational problems.
+Spent 15+ years building consumer technology products across Europe, USA and Asia, mostly in marketplaces (ride-hailing, food delivery), fintech and e-commerce. My focus now is applying AI agents, voice AI and automation to operational problems.
 
 **Focus:** AI agents · Voice AI · Marketplaces · Automation
 
 ## Experience
 
-- Marketplaces and marketplace optimization
+- Marketplaces and algorithmic optimization using machine learning models
 - Payments
 - E-commerce
-- Machine learning models
 - AI-driven automation
 
 ## What I am working on
 
 - AI chat and voice agents for booking and customer support
-- Marketplace optimization systems
-- AI copilots for operations teams
+- Tinkering with AI agents
 
 ## Current experiments
 
-- Voice AI for taxi booking
-- AI agents that complete operational tasks end to end
-- A task management app for my shopping
+- AI agents that support operational tasks
+- Language learning apps
 
 ## Product principles
 
@@ -37,12 +34,11 @@ I expand on these in [Things I believe](https://sayanmaiti.substack.com/p/things
 
 ## Currently learning
 
-Python · Prompt engineering · LLMs (OpenAI, Claude, Gemini) · Simple web apps
+Python · Prompt engineering · LLMs (Claude, OpenAI, Gemini) · Simple web apps
 
 ## Open to
 
 - Product collaboration
-- Advisory 
 - Learning from others building in this space
 
 ## Elsewhere

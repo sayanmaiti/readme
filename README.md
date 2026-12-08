@@ -35,14 +35,14 @@ I have spent 15+ years building consumer technology products across Europe and A
 
 I expand on these in [Things I believe](https://sayanmaiti.substack.com/p/things-i-believe).
 
-## Currently exploring
+## Currently learning
 
 Python · Prompt engineering · LLMs (OpenAI, Claude, Gemini) · Simple web apps
 
 ## Open to
 
 - Product collaboration
-- Advisory and consulting work
+- Advisory 
 - Learning from others building in this space
 
 ## Elsewhere
